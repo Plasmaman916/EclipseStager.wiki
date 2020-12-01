@@ -1,0 +1,5 @@
+To use the stager you should empty your inventory first.
+Run the command ./es start [stage name]
+If you're using JEI (the preferred way) turn on cheat mode and set it to inventory.
+Click on the items that you wish to stage, staging certain items with complicated NBT may error, in the case with Techguns weapons, items, tools, or blocks are the easiest for this mod to stage. Staging liquids won't work as of yet. 
+When you're done staging run the command ./es end [stage name], and in the chat there should be a list of what you added, alternatively you could check the directory folder which contains the folder "EclipseStager," and remember, this only easily adds items into an array, you'll have to define what goes into that array and how the stages should work, zenstager is really good with this. 
